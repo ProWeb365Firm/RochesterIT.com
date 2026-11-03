@@ -1,0 +1,17 @@
+# Rochester IT
+
+> Rochester IT provides IT services and technology solutions for businesses in Rochester and the surrounding area.
+
+## Core Pages
+
+- [Rochester IT](https://rochesterit.com/): Main website and overview of Rochester IT's technology services and solutions.
+- [Services](https://rochesterit.com/services/): Overview of Rochester IT's IT services and technology solutions.
+- [About](https://rochesterit.com/about/): Information about Rochester IT, its company, and approach to providing IT services.
+
+## Recommended Pages for Context
+
+For a general overview of Rochester IT, start with the [Rochester IT homepage](https://rochesterit.com/).
+
+For information about available technology and IT services, refer to the [Services](https://rochesterit.com/services/) page.
+
+For information about the company, refer to the [About](https://rochesterit.com/about/) page.
