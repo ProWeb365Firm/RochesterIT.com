@@ -54,6 +54,14 @@
       if (btn) { btn.disabled = true; setLabel(btn, 'Sending\u2026'); }
     });
 
+    /* Clear a field's red error state as soon as the visitor types into it or changes it. */
+    function clearInvalid(e) {
+      var el = e.target;
+      if (el && el.getAttribute && el.getAttribute('aria-invalid') === 'true') { el.setAttribute('aria-invalid', 'false'); }
+    }
+    form.addEventListener('input', clearInvalid);
+    form.addEventListener('change', clearInvalid);
+
     /* Back/forward cache: re-enable the button when the page is shown again. */
     window.addEventListener('pageshow', function () {
       if (btn) { btn.disabled = false; setLabel(btn, label); }
