@@ -65,7 +65,6 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 :root { --wp-internal-comment: "Placeholder for wp_hoist_late_printed_styles() to replace with the global-styles printed at wp_footer." }
 /*# sourceURL=wp-global-styles-placeholder-inline-css */
 </style>
-<link rel="stylesheet" id="contact-form-7-css" href="/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=5.4" media="all">
 <link rel="stylesheet" id="toc-screen-css" href="/wp-content/plugins/table-of-contents-plus/screen.min.css?ver=2411.1" media="all">
 <link rel="stylesheet" id="addon-css-css" href="/wp-content/themes/ProWeb365/css/addon.css?v=1790870628&amp;ver=7.1.2" media="all">
 <link rel="stylesheet" id="html5blank-css" href="/wp-content/themes/ProWeb365/style.css?ver=1.0" media="all">
@@ -80,7 +79,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 
           gtag('config', 'UA-114312898-1');
         </script>
-	</head>
+	<link rel="stylesheet" id="ri-forms-css" href="/ri-forms.css?ver=1">
+</head>
 	<body data-rsssl="1" class="home wp-singular page-template page-template-template-home page-template-template-home-php page page-id-25 wp-theme-ProWeb365">
         <header id="home" class="header clear" role="banner">
             <div class="menu_logo_main">
@@ -177,41 +177,33 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
                     CONTACT                </a>
             </h3>
             <div class="content_contact">
-                <div role="form" class="wpcf7" id="wpcf7-f51-o1" lang="en-US" dir="ltr">
-<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
-<form action="/?simply_static_page=1#wpcf7-f51-o1" method="post" class="wpcf7-form init" novalidate="novalidate" data-status="init">
-<div style="display: none;">
-<input type="hidden" name="_wpcf7" value="51">
-<input type="hidden" name="_wpcf7_version" value="5.4">
-<input type="hidden" name="_wpcf7_locale" value="en_US">
-<input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f51-o1">
-<input type="hidden" name="_wpcf7_container_post" value="0">
-<input type="hidden" name="_wpcf7_posted_data_hash" value="">
-<input type="hidden" name="_wpcf7_recaptcha_response" value="">
-</div>
+                <div class="wpcf7 ri-wrap" id="wpcf7-f51-o1" lang="en-US" dir="ltr">
+<form action="https://forms.rochesterit.com/send.php" method="post" class="ri-form wpcf7-form" aria-label="Contact form" novalidate>
+<input type="hidden" name="_back" value="/">
+<div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><input type="text" name="website_url" value="" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore data-form-type="other"></div>
 <div class="contact_row_main">
 <div>
-<label> Your Name (*)</label><br>
-    <span class="wpcf7-form-control-wrap your-name"><input type="text" name="your-name" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false"></span>
+<label for="ri-name"> Your Name (*)</label><br>
+    <span class="wpcf7-form-control-wrap your-name"><input type="text" id="ri-name" name="your-name" value="" size="40" maxlength="100" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" required aria-required="true" aria-invalid="false" autocomplete="name"></span>
 </div>
 <div>
-<label> Your Email (*)</label><br>
-    <span class="wpcf7-form-control-wrap your-email"><input type="email" name="your-email" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-email wpcf7-validates-as-required wpcf7-validates-as-email" aria-required="true" aria-invalid="false"></span>
+<label for="ri-email"> Your Email (*)</label><br>
+    <span class="wpcf7-form-control-wrap your-email"><input type="email" id="ri-email" name="your-email" value="" size="40" maxlength="200" class="wpcf7-form-control wpcf7-text wpcf7-email wpcf7-validates-as-required wpcf7-validates-as-email" required aria-required="true" aria-invalid="false" autocomplete="email"></span>
 </div>
 <div>
-<label> Subject </label><br>
-    <span class="wpcf7-form-control-wrap your-subject"><input type="text" name="your-subject" value="" size="40" class="wpcf7-form-control wpcf7-text" aria-invalid="false"></span>
+<label for="ri-subject"> Subject </label><br>
+    <span class="wpcf7-form-control-wrap your-subject"><input type="text" id="ri-subject" name="your-subject" value="" size="40" maxlength="200" class="wpcf7-form-control wpcf7-text" aria-invalid="false"></span>
 </div>
 </div>
 <div class="contact_row_main">
-<label> Your Message</label><br>
-    <span class="wpcf7-form-control-wrap your-message"><textarea name="your-message" cols="40" rows="10" class="wpcf7-form-control wpcf7-textarea" aria-invalid="false"></textarea></span>
+<label for="ri-message"> Your Message</label><br>
+    <span class="wpcf7-form-control-wrap your-message"><textarea id="ri-message" name="your-message" cols="40" rows="10" maxlength="5000" class="wpcf7-form-control wpcf7-textarea" aria-invalid="false"></textarea></span>
 </div>
 <div class="contact_row_main">
-
+<div class="ri-turnstile"><div class="cf-turnstile" data-sitekey="0x4AAAAAAGmIQwYN7aJmb-ko"></div></div>
 </div>
 <p><input type="submit" value="Send" class="wpcf7-form-control wpcf7-submit"></p>
-<div class="wpcf7-response-output" aria-hidden="true"></div></form></div>            </div>
+<div class="ri-response" role="status" aria-live="polite" hidden></div></form></div>            </div>
         </div>
     </div>
 </div>
@@ -257,22 +249,11 @@ wp.apiFetch.nonceEndpoint = "/wp-admin/admin-ajax.php?action=rest-nonce";
 //# sourceURL=wp-api-fetch-js-after
 </script>
 <script id="wp-polyfill-js" src="/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0" type="text/javascript"></script>
-<script id="contact-form-7-js-extra" type="text/javascript">
-var wpcf7 = [];
-//# sourceURL=contact-form-7-js-extra
-</script>
-<script id="contact-form-7-js" src="/wp-content/plugins/contact-form-7/includes/js/index.js?ver=5.4" type="text/javascript"></script>
 <script id="toc-front-js-extra" type="text/javascript">
 var tocplus = {"visibility_show":"show","visibility_hide":"hide","width":"Auto"};
 //# sourceURL=toc-front-js-extra
 </script>
 <script id="toc-front-js" src="/wp-content/plugins/table-of-contents-plus/front.min.js?ver=2411.1" type="text/javascript"></script>
-<script id="google-recaptcha-js" src="https://www.google.com/recaptcha/api.js?render=6LcWn5cUAAAAAM9dM_Z7FCJrqs4ByfQOwGJPPCSE&ver=3.0" type="text/javascript"></script>
-<script id="wpcf7-recaptcha-js-extra" type="text/javascript">
-var wpcf7_recaptcha = {"sitekey":"6LcWn5cUAAAAAM9dM_Z7FCJrqs4ByfQOwGJPPCSE","actions":{"homepage":"homepage","contactform":"contactform"}};
-//# sourceURL=wpcf7-recaptcha-js-extra
-</script>
-<script id="wpcf7-recaptcha-js" src="/wp-content/plugins/contact-form-7/modules/recaptcha/index.js?ver=5.4" type="text/javascript"></script>
 <script id="wp-emoji-settings" type="application/json">
 {"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"/wp-includes/js/wp-emoji-release.min.js?ver=7.1.2"}}
 </script>
@@ -328,5 +309,7 @@ $(document).ready(function (t) {
 });
 
 </script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="/ri-forms.js?ver=1" defer></script>
 	</body>
 </html>

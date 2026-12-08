@@ -1,0 +1,8 @@
+/* Contact form (static replacement for Contact Form 7). */
+.ri-turnstile{min-height:65px;margin:15px 0 5px}
+.ri-form input[aria-invalid="true"],.ri-form textarea[aria-invalid="true"]{border-color:#dc3232 !important}
+.ri-form input[type="submit"][disabled]{opacity:.7;cursor:progress}
+.ri-response{margin:20px 0 0;padding:10px 16px;border:2px solid #333;background:#fff;color:#222;font-size:15px;line-height:1.5}
+.ri-response[hidden]{display:none}
+.ri-response.ri-ok{border-color:#46b450}
+.ri-response.ri-err{border-color:#dc3232}
